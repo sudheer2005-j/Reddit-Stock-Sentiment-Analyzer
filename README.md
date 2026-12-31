@@ -26,24 +26,27 @@ The core idea is to bridge the gap between unstructured, noisy social media chat
 * **Scalable Design**: Built with modular, reusable code that can be easily extended to new sectors, subreddits, or models.
 
 ## How to Run This Project
+## Installation and Setup
 
-**1. Clone the Repository**
+### 1. Clone the Repository
+
 ```bash
-git clone [https://github.com/GuitarHero-28/sentimental-analysis.git](https://github.com/GuitarHero-28/sentimental-analysis.git)
-cd sentimental-analysis
+git clone https://github.com/sudheer2005-j/Reddit-Stock-Sentiment-Analyzer.git
+cd Reddit-Stock-Sentiment-Analyzer
 ```
 
-**2. Set Up a Virtual Environment**
+### 2. Set Up a Virtual Environment
+
 ```bash
-python -m venv venv
-source venv/bin/activate  # On Windows, use `venv\Scripts\activate````
+python3 -m venv venv
+source venv/bin/activate
 ```
 
-**3. Install Dependencies All required libraries are listed in the requirements.txt file.**
-```bash
-pip install -r requirements.txt```
-```
+### 3. Install Dependencies
 
+```bash
+pip install -r requirements.txt
+```
 **4. Configure the Project Before running, you may need to update the config.py file with your own settings, such as:**
 <br>
 Reddit API credentials 
